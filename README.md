@@ -1,5 +1,7 @@
 # Patent Lab — 선행기술 조사·사내 문서 RAG
 
+[![CI](https://github.com/MZUI3/patent-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/MZUI3/patent-lab/actions/workflows/ci.yml)
+
 아이디어를 입력하면 가까운 한국 선행 특허를 찾아 **구성요소별로 청구항과 대비**하고, "이미 나와 있다"는 판정마다 **공보 원문(요약·청구항) 구절을 코드로 검증**해 보여 주는 서비스입니다. 연구 조직 안에서 쓰는 상황을 가정해 **로그인·문서별 열람 권한·자료 등급별 LLM 전송 정책·감사 로그**를 두고, 권한 밖 노출과 문서 속 악성 지시(프롬프트 인젝션)를 평가셋으로 잽니다.
 
 | 선행기술 조사 결과 | 구성요소 대비와 청구항 근거 | 사내 문서 질의응답과 전송 정책 |
